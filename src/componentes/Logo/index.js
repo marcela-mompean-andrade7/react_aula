@@ -1,12 +1,20 @@
-import './estilo.css';
 import logo from '../../imagens/logo.svg';
+import styled from 'styled-components';
+
+const LogoImagens = styled.img`
+    margin-right: 10px;
+`
+const LogoContainer = styled.div`
+  display: flex;
+  font-size: 30px;
+`
 
 function Logo() {
     return (
-        <div className='logo'>
-            <img src={logo} alt='logo' className='logo-img'></img>
+        <LogoContainer>
+            <LogoImagens src={logo} alt='logo' />
             <p><strong>SENAI Books</strong></p>
-        </div>
+        </LogoContainer>
     )
 }
 
